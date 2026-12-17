@@ -1,0 +1,8 @@
+run,status,detail
+failed-f-mix16-0-1797520503,FAILED,SRS collision during attach
+failed-f-paper110-0-1797520622,FAILED,SRS collision during attach
+failed-p-1-0-before-guard,FAILED,regression learner reset
+failed-p-10-0-cold,FAILED,SR starvation and RLF
+smoke,SUCCESS,ICMP 120/120 and learner ready
+smoke-5prb,FAILED,no readiness
+smoke-short,FAILED,no readiness
