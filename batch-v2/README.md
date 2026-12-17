@@ -2,7 +2,7 @@
 
 **[打开新报告 RESULTS.md](RESULTS.md)** · [主动上行](reports/proactive_ul_report.md) · [频选上行](reports/frequency_selective_ul_report.md) · [论文对照](reports/Paper_vs_Reproduction.md) · [上一批结果](../README.md)
 
-本批是软件仿真。主仓库、二级子模块和 Docker 环境沿用[上一批部署](../GUIDE.zh-CN.md)。本批只改独立副本，保留上一批源码、配置、图表与数据。论文来源为 [arXiv 2607.26012](https://arxiv.org/pdf/2607.26012)，源码固定到 [wineslab/MAC-Gyver f8fb5e3](https://github.com/wineslab/MAC-Gyver/tree/f8fb5e3e435c42bd4a2938981fdf12a415ff0d85)。本机原论文 PDF SHA-256 为 a504178653c544e74420bdccfe469b206febee625248e144204db60bd6004a8a。
+本批于 2026 年 12 月 17 日至 18 日在 WSL2 Ubuntu 和 Docker 内执行，全部是软件仿真。主仓库、二级子模块和 Docker 环境沿用[上一批部署](../GUIDE.zh-CN.md)。本批只改独立副本，保留上一批源码、配置、图表与数据。论文来源为 [arXiv 2607.26012](https://arxiv.org/pdf/2607.26012)，源码固定到 [wineslab/MAC-Gyver f8fb5e3](https://github.com/wineslab/MAC-Gyver/tree/f8fb5e3e435c42bd4a2938981fdf12a415ff0d85)。本机原论文 PDF SHA-256 为 a504178653c544e74420bdccfe469b206febee625248e144204db60bd6004a8a。
 
 ## 1. 从公开数据重画图
 
@@ -39,16 +39,17 @@ REPS="0 1" UES="1 3" bash scripts/run_all_proactive.sh
 REPS=0 PROFILES="v0 v1 v2 v5" bash scripts/run_all_frequency_selective.sh
 ~~~
 
-默认五个种子下标为 0 至 4。各脚本使用独占锁，同一时刻只有一套网络运行。每个种子与 UE 数或移动性配置启动一套网络，组内业务串行。完成后移除本项目容器，确认标签下无遗留。启动失败、未学习完成或断链均保留日志。CAPTURED 表示完成采集。统计脚本复核后才生成 PASS。批处理脚本跳过 PASS，检查失败时保留带时间戳的 failed- 目录，每组最多尝试三次。对已验证的数据不做覆盖。需中断时在前台按 Ctrl+C，脚本用 finally 清理本轮网络。创建 pause-pro 或 pause-freq 文件可在当前网络运行结束后停下对应脚本，续跑前移走暂停标记。
+默认五个种子下标为 0 至 4。各脚本使用独占锁，同一时刻只有一套网络运行。每个种子与 UE 数或移动性配置启动一套网络，组内业务串行。完成后移除本项目容器，确认标签下无遗留。启动失败、未学习完成或断链均保留日志。CAPTURED 表示完成采集。统计脚本复核后才生成 PASS。批处理脚本跳过 PASS，检查失败时保留带时间戳的 failed- 目录，每组最多尝试三次。首种子在现场调试后逐项核验，后续种子通过 run_checked.sh 自动核验。对已验证的数据不做覆盖。需中断时在前台按 Ctrl+C，脚本用 finally 清理本轮网络。创建 pause-pro 或 pause-freq 文件可在当前网络运行结束后停下对应脚本，续跑前移走暂停标记。
 
 ~~~bash
 # 仅在有完整原始数据的工作区执行
 "$LAB/plots/bin/python" scripts/process_results.py --rebuild
+"$LAB/plots/bin/python" scripts/srs_checks.py
 "$LAB/plots/bin/python" scripts/plot_results.py
 "$LAB/plots/bin/python" scripts/overview.py
 ~~~
 
-[验收清单](processed_data/acceptance.csv) 的 command 列给出每次网络运行的实际入口，同一网络对应多行。原始数据位于 RESULT_ROOT/raw_data/运行名。p-10-0 表示 10 UE、种子下标 0，f-mix16-0 表示 16 个移动 UE 和 16 个准静态 UE。v0、v1、v2、v5 分别对应准静态、1、2、5 km/h。mix8、mix16、mix24 是 5 km/h UE 的数目，paper96 和 paper110 是图 20 的两种路损，levy 表示间歇移动。每轮的 [runs](runs/) 目录提供独立 YAML、信道种子、发流与测量窗、路由和筛选后的日志。完整数据包含终端身份与控制面细节，仅在运行机保留。原始文件哈希可用于比对本地副本。
+[验收清单](processed_data/acceptance.csv) 的 command 列给出每次网络运行的实际入口，同一网络对应多行。原始数据位于 RESULT_ROOT/raw_data/运行名。p-10-0 表示 10 UE、种子下标 0，f-mix16-0 表示 16 个移动 UE 和 16 个准静态 UE。v0、v1、v2、v5 分别对应准静态、1、2、5 km/h。mix8、mix16、mix24 是 5 km/h UE 的数目，paper96 和 paper110 是图 20 的两种路损，levy 表示间歇移动。每轮的 [runs](runs/) 目录提供独立 YAML、信道种子、发流与测量窗、路由和筛选后的日志。完整数据包含终端身份与控制面细节，仅在运行机保留。原始文件哈希可用于比对本地副本。原始证据在本机，公开 GitHub 提供经过筛选的记录与逐包、逐 UE 分析表。复算全部原始数据需要在原工作区执行，公开表足以独立重画图表、重建文档和核对汇总。
 
 ## 3. 调度改动与公平性
 
@@ -61,6 +62,12 @@ REPS=0 PROFILES="v0 v1 v2 v5" bash scripts/run_all_frequency_selective.sh
 - 每次 CDL 的基础种子为 0xCD100001 加种子下标乘 1009，再加 UE 编号。推理词序列使用 (46000 + 下标) × 101 + UE 编号。BLER 随机状态与移动时段沿用源码按 UE 初始化的常量。Lévy-walk 的种子为 0xA5C3D700 异或 2654435761 × (UE 编号 + 1)，取低 32 位。模拟器按 0.5 Hz 与 16.2 Hz 变换信道时间，未额外生成几何坐标。
 - 收包时间按真实应用记录计算，所有时间戳共享宿主系统时钟。频选速率按窗口中真实收到的字节数计算，尾部排队未交付的字节不计入。Jain 指数为 (Σx)² / (32 × Σx²)。PRB-slot 占用为含重传上行累计 PRB 增量除以 106 × 600 × 实际采样秒数，未扣控制和参考信号。每 5 ms 有两个整上行槽和一个混合槽，等权计入。SRS 开销以样本对数和周期表示，调度开销用授权量、频选提交尝试与 ≥500 µs 晚点时隙比例表示。每次检查窗口内的 MAC 计数只取内部采样点并留 12 ms 边界，避免把下一策略的计数混入。没有把分支尝试次数当成成功提交次数。
 
-## 4. 数据字段
+## 4. 版本与失败记录
+
+原始工作区的 gNB 二进制 SHA-256 运行前后均为 76218094fe841a69302f61bc5eb3d61d2a53c96c3f9920c340cc6951855bb5f1。实验使用的测量代码由 [instrument_batch.py](scripts/instrument_batch.py) 在实验副本中添加。首次频选采集早于两项学习阶段的修复，频选不注册 AUGUSTE，不调用这两项逻辑。单 UE 的正式首轮早于多 UE 分组适配，该分支对 1 至 3 UE 直接放行。各轮具体策略以 mac.log 的 C 行和 windows.json 为准。
+
+失败台账把未通过的网络尝试与正式样本分开。SRS 冲突出现在入网阶段，保留原始断言，未通过关闭检测或缩减人数绕过。第四轮即 rep=3 的 1 UE (1,2) 和 3 UE (0,1) 请求响应均在首次预热后就绪偏晚，对应 windows.json 指向追加序列，未把首次序列混入正式统计。日志中 rep 从 0 开始。
+
+## 5. 数据字段
 
 events 文件的 G 行依次为墙钟、RNTI、帧、槽、起始 RB、宽度、MCS、主动标记、gNB 信道秒数。U 行为主动授权回报的时间、RNTI、CRC、用户字节、RB 数。L 行为学习状态变化，1 表示置信态。A 行记录反向时间差。S 行为时间、RNTI、起始 RB、逐 RB 的 SRS 信道功率。频选 recv.log 记录接收时刻、UE、序号、发送时刻，每包大小固定。推理端日志按 UE、端口和向量摘要关联，公开的 [packets.csv](processed_data/packets.csv) 提供可重算的时延样本。时间字段为毫秒，频域位置从 0 开始。

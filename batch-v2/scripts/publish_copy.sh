@@ -4,6 +4,7 @@ cd "$(dirname "$0")/.."
 public=${1:?path to batch-v2 in the public report checkout}
 py=${ANALYSIS_PYTHON:-$HOME/AIscheduling/plots/bin/python}
 "$py" scripts/process_results.py
+"$py" scripts/srs_checks.py
 "$py" scripts/plot_results.py
 "$py" scripts/overview.py
 "$py" scripts/package.py "$public"

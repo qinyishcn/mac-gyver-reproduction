@@ -1,0 +1,172 @@
+[
+  {
+    "mode": "rr",
+    "alg": "01",
+    "prefix": "rr-01-0",
+    "seq": 1,
+    "code": 1,
+    "warm": 55,
+    "count": 100,
+    "epoch": 1797528011.3064427,
+    "pre": 1797528014.2214427,
+    "ready": {
+      "d6d0": 1797528012.769095
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "rr",
+    "alg": "12",
+    "prefix": "rr-12-0",
+    "seq": 2,
+    "code": 2,
+    "warm": 55,
+    "count": 100,
+    "epoch": 1797528020.3006377,
+    "pre": 1797528023.2156377,
+    "ready": {
+      "d6d0": 1797528021.324578
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "rr",
+    "alg": "PF",
+    "prefix": "rr-PF-0",
+    "seq": 3,
+    "code": 3,
+    "warm": 55,
+    "count": 100,
+    "epoch": 1797528029.2458,
+    "pre": 1797528032.1608,
+    "ready": {},
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "periodic",
+    "alg": "PF",
+    "prefix": "periodic-PF-0",
+    "seq": 4,
+    "code": 4,
+    "warm": 97,
+    "count": 194,
+    "epoch": 1797528038.239454,
+    "pre": 1797528039.239454,
+    "ready": {},
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "periodic",
+    "alg": "01",
+    "prefix": "periodic-01-0",
+    "seq": 5,
+    "code": 5,
+    "warm": 97,
+    "count": 194,
+    "epoch": 1797528042.2362165,
+    "pre": 1797528043.2362165,
+    "ready": {
+      "d6d0": 1797528042.444579
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "periodic",
+    "alg": "11",
+    "prefix": "periodic-11-0",
+    "seq": 6,
+    "code": 6,
+    "warm": 97,
+    "count": 194,
+    "epoch": 1797528046.2331889,
+    "pre": 1797528047.2331889,
+    "ready": {
+      "d6d0": 1797528046.444087
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "periodic",
+    "alg": "12",
+    "prefix": "periodic-12-0",
+    "seq": 7,
+    "code": 7,
+    "warm": 97,
+    "count": 194,
+    "epoch": 1797528050.2302563,
+    "pre": 1797528051.2302563,
+    "ready": {
+      "d6d0": 1797528050.439094
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "edge",
+    "alg": "PF",
+    "prefix": "edge-PF-0",
+    "seq": 8,
+    "code": 8,
+    "warm": 102,
+    "count": 51,
+    "epoch": 1797528054.8289201,
+    "pre": 1797528059.41892,
+    "ready": {},
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "edge",
+    "alg": "21",
+    "prefix": "edge-21-0",
+    "seq": 9,
+    "code": 9,
+    "warm": 102,
+    "count": 51,
+    "epoch": 1797528062.369643,
+    "pre": 1797528066.959643,
+    "ready": {
+      "d6d0": 1797528065.309608
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "edge",
+    "alg": "01",
+    "prefix": "edge-01-0",
+    "seq": 10,
+    "code": 10,
+    "warm": 102,
+    "count": 51,
+    "epoch": 1797528069.9117699,
+    "pre": 1797528074.5017698,
+    "ready": {
+      "d6d0": 1797528072.814092
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  },
+  {
+    "mode": "edge",
+    "alg": "12",
+    "prefix": "edge-12-0",
+    "seq": 11,
+    "code": 11,
+    "warm": 102,
+    "count": 51,
+    "epoch": 1797528077.453602,
+    "pre": 1797528082.043602,
+    "ready": {
+      "d6d0": 1797528080.394628
+    },
+    "eligible": true,
+    "traffic_seed": 46004
+  }
+]

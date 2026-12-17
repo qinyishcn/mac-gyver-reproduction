@@ -1,6 +1,6 @@
 from process_results import rows,save
 from pathlib import Path
-from statistics import mean,stdev
+from statistics import mean,stdev,median
 import os,math,collections,csv
 os.chdir(Path(__file__).resolve().parents[1])
 R=Path('reports');R.mkdir(exist_ok=True)
@@ -127,3 +127,48 @@ PF 组中，准静态与 5 km/h 的相邻 SRS 频域功率轮廓平均相关系�
 MCS 按授权决策时刻的信道状态分类，对新传授权加权。相关系数与增益的散点只描述关联。每 UE 吞吐、Jain 指数、PRB 分配次数、SRS 样对数、调度分支计数和时隙晚点率见 [结果表](../processed_data/frequency.csv)、[每 UE 数据](../processed_data/ue.csv)、[每 PRB 数据](../processed_data/prb.csv) 和 [测量窗](../processed_data/windows.csv)。计数不能代替 CPU 周期或真实射频开销。本次没有测量芯片能耗。
 '''
 (R/'frequency_selective_ul_report.md').write_text(freqrep)
+
+ss=get('srs_state')
+def metric(pr,p,m,key):return M(ss,key,profile=pr,policy=p,moving=m)
+srows=[]
+for pr,m,txt in [('v0',0,'准静态'),('v1',1,'1 km/h'),('v2',1,'2 km/h'),('v5',1,'5 km/h'),('levy',0,'Lévy 暂停'),('levy',1,'Lévy 移动')]:
+ srows.append([txt]+[f'{metric(pr,p,m,k):.3f}' for p in pols for k in ('before_ratio','next_ratio')])
+late=get('late_sensitivity')
+sens=[[profiles[r['profile']],r['policy'],r['flagged_rep'],r['paired_n'],f"{float(r['all_gain_pct']):+.2f}%",f"{float(r['sensitivity_gain_pct']):+.2f}%"] for r in late if r['flagged_rep']]
+with (R/'frequency_selective_ul_report.md').open('a') as f:
+ f.write(f'''
+## 4. 把实际分配的 PRB 与前后两次 SRS 对齐
+
+{table(['条件','PF 前','PF 后','Fixed 前','Fixed 后','Refined 前','Refined 后'],srows)}
+每次新传按 UE 和决策时间找到相邻的两次 SRS。在每份快照内，实际分配区间的平均功率除以所有受测 RB 的平均功率。1 表示与全带均值相同。只保留两个快照相隔 45–115 ms 且分配区间与 SRS 有交集的授权，取交集内平均。每个种子内按授权加权，再对种子等权。移动状态根据授权时刻判断，靠近移动状态切换时两次快照可能处于不同状态。
+
+准静态下，Fixed 选中区间在下一次 SRS 的相对功率为 {metric("v0","Fixed",0,"next_ratio"):.3f}。5 km/h 时降为 {metric("v5","Fixed",1,"next_ratio"):.3f}。这说明频域优势的持续性明显降低。但高速组的应用层吞吐仍有增益，仅靠此指标无法把吞吐差额归因于准确预测信道。此处没有把下一次 SRS 当成 PUSCH 发送瞬间的真实信道。
+
+{fig('分配区间与前后 SRS 的对照','srs_retention')}
+[逐 UE 匹配](../processed_data/srs_match.csv) · [分状态逐轮统计](../processed_data/srs_state.csv) · [分状态区间](../processed_data/srs_state_ci.csv)
+
+## 5. 时隙晚点的敏感性检查
+
+PF、Fixed、Refined 的晚点率中位数分别为 {'、'.join(f"{pct:.2f}%" for pct in [median(float(r['late_pct']) for r in freq if r['policy']==p) for p in pols])}。全部记录中有 {sum(float(r['late_pct'])>50 for r in freq)} 条晚点率超过 50%。这是事后诊断阈值。主表保留全部通过验收的种子。下表仅作敏感性检查，如果任一策略超过该阈值，同时移除该场景、该种子下三个策略的记录，保留其余配对。
+{table(['受影响场景','策略','剔除下标','剩余配对数','原增益','诊断增益'],sens)}
+[全部场景敏感性表](../processed_data/late_sensitivity.csv)。晚点计数表示时钟线程落后至少一个时隙，不能直接换算成丢包。该分析没有消除 CPU 调度偏差。
+''')
+pair=[]
+for mode in tp:
+ k='p50_ms' if mode=='rr' else 'mean_ms'
+ a={'rr':'01','edge':'21','periodic':'11'}[mode]
+ for n in N:
+  ref=P(mode,n,'PF',k)
+  row=[tp[mode],n,show(a)]
+  for pol in [a,'12']:
+   vals=q(pro,mode=mode,ues=n,policy=pol)
+   row.extend([f"{ref-P(mode,n,pol,k):+.2f}",f"{P(mode,n,pol,k+'_gain_pct'):+.2f}",ci(vals,k+'_gain_pct')])
+  pair.append(row)
+with (R/'proactive_ul_report.md').open('a') as f:
+ f.write(f'''
+## 5. 配对改善与不确定性
+
+请求响应比较每轮 RTT 中位数，边缘推理和上报比较每轮均值。缩短量为基线减策略，正值表示本机时延更低。每个种子内先算相对改善，再跨种子计算均值和 95% t 区间。前一组列为对应业务的论文代表配置，后一组统一列出 (1,2)。论文上报场景给出 TW=1 起表现好，N 影响较小，这里另列 (1,1) 用于观察开销。
+{table(['业务','UE','代表参数','缩短 ms','降幅 %','95% CI（%）','(1,2) 缩短 ms','降幅 %','95% CI（%）'],pair)}
+多 UE 的请求响应通常能从加宽授权窗口获益，但相应的空授权也增加。10 UE 下，周期上报 (1,2) 的平均 PRB-slot 占用为 {P('periodic',10,'12','prb_pct'):.2f}%，PF 为 {P('periodic',10,'PF','prb_pct'):.2f}%。如果限制额外开销，应结合前文的空授权和资源曲线选参数。绝对时延的种子级标准差、置信区间与 P99 均保存在 [逐指标统计表](../processed_data/proactive_ci.csv)。
+''')

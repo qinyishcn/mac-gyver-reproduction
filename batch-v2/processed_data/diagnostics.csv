@@ -1,6 +1,13 @@
 run,status,detail
 failed-f-mix16-0-1797520503,FAILED,SRS collision during attach
+failed-f-mix16-2-1797523700,FAILED,SRS collision during attach
+failed-f-mix24-3-1797526022,FAILED,SRS collision during attach
 failed-f-paper110-0-1797520622,FAILED,SRS collision during attach
+failed-f-paper96-1-1797521828,FAILED,SRS collision during attach
+failed-f-v1-1-1797522227,FAILED,SRS collision during attach
+failed-f-v1-2-1797523999,FAILED,SRS collision during attach
+failed-f-v1-3-1797525684,FAILED,SRS collision during attach
+failed-f-v2-4-1797527815,FAILED,SRS collision during attach
 failed-p-1-0-before-guard,FAILED,regression learner reset
 failed-p-10-0-cold,FAILED,SR starvation and RLF
 smoke,SUCCESS,ICMP 120/120 and learner ready

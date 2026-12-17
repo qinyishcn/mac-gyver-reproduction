@@ -44,7 +44,7 @@ summary=f'''# MAC-Gyver 批量验证 · 主动上行与频率选择性调度
 
 [主动调度报告](reports/proactive_ul_report.md) · [频选报告](reports/frequency_selective_ul_report.md) · [论文逐项对照](reports/Paper_vs_Reproduction.md) · [复跑方法](README.md) · [逐项验收](processed_data/acceptance.csv)
 
-**{num}/18 个业务与 UE 数组合通过验证。32 UE 的同速、混合、Lévy-walk 三类场景均完成。** 本报告单独记录第二批实验，未合并上一份报告的数据。共 {runs} 次通过检查的网络运行、{len(pro)+len(freq)} 条策略级结果，每种条件使用 {reptext} CDL 信道种子。全部数字来自本机 mac-emu。没有使用真实射频或商用终端。
+**{num}/18 个业务与 UE 数组合通过验证。32 UE 的同速、混合、Lévy-walk 三类场景均完成。** 本报告单独记录第二批实验，未合并上一份报告的数据。共 {runs} 次通过检查的网络运行、{len(pro)+len(freq)} 条策略级结果，每种条件使用 {reptext} CDL 信道种子。主动调度有 {sum(int(r["delivered"]) for r in pro):,} 条正式时延样本，频选有 {len(ue):,} 条逐 UE 结果。全部数字来自本机 mac-emu。没有使用真实射频或商用终端。
 
 ## 主要结果
 
@@ -77,7 +77,7 @@ UE 数为 {ns}。每个格子都做了反应式 SR/PF 对照。请求响应列 R
 | BLOCKED | 二维地理轨迹 | 公开模型只有移动与暂停的时间表，已输出 32 UE 的状态、累计距离和速度。|
 | NOT RUN | 全部 TW×N 网格、Oracle MCS | 本次按业务选择代表参数，频选按默认 MCS 做三策略对照。|
 
-原论文的算法验证与数值复现须分别理解。32 UE 的时隙晚点率范围为 {min(float(r['late_pct']) for r in freq):.2f}% 至 {max(float(r['late_pct']) for r in freq):.2f}%。同种子按正反两次顺序轮换策略，信道时间连续，各策略没有逐时隙重放同一瞬时信道。时隙晚点、前段队列、链路自适应和宿主负载可能影响差值。置信区间只刻画本次种子间差异，不消除系统偏差。
+**实时性限制。** 32 UE 的时隙晚点率范围为 {min(float(r['late_pct']) for r in freq):.2f}% 至 {max(float(r['late_pct']) for r in freq):.2f}%。同种子按正反两次顺序轮换策略，信道时间连续，各策略没有逐时隙重放同一瞬时信道。时隙晚点、前段队列、链路自适应和宿主负载可能影响差值。置信区间只刻画本次种子间差异，不消除系统偏差。[时隙晚点敏感性检查](reports/frequency_selective_ul_report.md#5-时隙晚点的敏感性检查) 对异常组做了整组移除后的比较，保留全部主结果。
 
 原始记录、各轮配置和每张图的本机绝对路径保存在本地索引。公开目录保留[配置与 MAC 摘录](runs/)、[逐包时延](processed_data/packets.csv)、[逐 UE 吞吐](processed_data/ue.csv)、[各条件与种子](processed_data/acceptance.csv)和[原始文件哈希](processed_data/raw_sha256.csv)。完整控制面与身份材料只留在本机。
 '''

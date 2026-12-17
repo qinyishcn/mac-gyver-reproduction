@@ -1,0 +1,54 @@
+#@ ues: 32
+#@ mode: throughput
+gnb:
+  tx_power_dbm: 24
+  antenna_gain_dbi: 8
+  noise_figure_db: 5
+
+ue_defaults:
+  noise_figure_db: 9
+
+srs_noise: true
+
+pathloss_models:
+  near_cell:
+    type: fixed
+    fixed_db: 110
+
+fading_profiles:
+  f0:
+    type: cdl
+    cdl_profile: B
+    delay_spread_ns: 300
+    channel_seed: 3440378866
+    doppler_hz: 0.5
+  f1:
+    type: cdl
+    cdl_profile: B
+    delay_spread_ns: 300
+    channel_seed: 3440378866
+    doppler_hz: 6.48
+  f2:
+    type: cdl
+    cdl_profile: B
+    delay_spread_ns: 300
+    channel_seed: 3440378866
+    doppler_hz: 16.2
+radio_profiles:
+  em9293:
+    bler_floor: 1.2e-5
+    pucch_dtx_window_ns: 475
+    pucch_dtx_sigma_ns: 140
+ues:
+  - ue_ids: [0, 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30]
+    radio_profile: em9293
+    pathloss_model: near_cell
+    fading_profile: f0
+  - ue_ids: [1, 5, 9, 13, 17, 21, 25, 29]
+    radio_profile: em9293
+    pathloss_model: near_cell
+    fading_profile: f1
+  - ue_ids: [3, 7, 11, 15, 19, 23, 27, 31]
+    radio_profile: em9293
+    pathloss_model: near_cell
+    fading_profile: f2

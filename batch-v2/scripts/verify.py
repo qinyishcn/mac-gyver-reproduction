@@ -28,6 +28,7 @@ for a in ['proactive','frequency']:
 assert len(load('sizes'))==6*4*51*n
 assert len(load('ue'))==32*30*n
 assert len(load('prb'))==106*30*n
+assert len(load("srs_state")) == 48*n
 for run in {r['run'] for r in acc}:
  d=Path('runs')/run;log=(d/'mac.log').read_text()
  conf=json.loads((d/'scenario.json').read_text())
@@ -40,11 +41,11 @@ for run in {r['run'] for r in acc}:
   assert len((d/'srs_first.log').read_text().splitlines())>=32
 for p in [*Path('.').glob('*.md'),*Path('reports').glob('*.md')]:
  for link in re.findall(r'\]\(([^)]+)\)',p.read_text()):
-  if not link.startswith('http'):assert (p.parent/link).exists(),(p,link)
+  if not link.startswith('http'):assert (p.parent/link.split('#')[0]).exists(),(p,link)
 for e in ['png','pdf']:
- files=list(Path('figures').glob('*/*.'+e));assert len(files)==18
+ files=list(Path('figures').glob('*/*.'+e));assert len(files)==19
  for f in files:
   assert f.stat().st_size>5000 and f.read_bytes().startswith(b'%PDF-' if e=='pdf' else b'\x89PNG')
 for p in Path('runs').rglob('*'):
  if p.is_file():assert not re.search(rb'(?i)(password|imsi|supi|secret|private key|github_pat_|ghp_|/home/|/mnt/c/)',p.read_bytes()),p
-print('PASS',len(acc),'policy/seed rows,',len(sets),'settings,',n,'replications, 18 PNG + PDF pairs')
+print('PASS',len(acc),'policy/seed rows,',len(sets),'settings,',n,'replications, 19 PNG + PDF pairs')

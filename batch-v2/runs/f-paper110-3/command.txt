@@ -1,0 +1,1 @@
+python3 scripts/frequency.py paper110 3

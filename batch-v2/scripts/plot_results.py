@@ -148,6 +148,17 @@ def freq():
      if p=='Fixed':a.annotate(pr,(x,y),xytext=(1,6+7*(j%2)),textcoords='offset points',size=7)
   a.axhline(0,color='#a6b3bc',lw=.8);a.set(xlabel='Adjacent SRS power-profile correlation',ylabel='UL gain over PF (%)',title='96 dB, group means' if len(q)>1 else 'Lévy-walk, individual seeds')
  finish(f,'srs_gain')
+ states=read('srs_state')
+ subset=[]
+ for r in states:
+  if r['profile'] in hom+['levy']:
+   r['state']=r['profile']+(r['moving'] if r['profile']=='levy' else '')
+   subset.append(r)
+ f,ax=canvas('Do the selected PRBs remain strong?  /  32 UEs, 96 dB',pol,2,2,(13,8))
+ for a,k,t,y in zip(ax,['before_ratio','next_ratio','srs_corr','age_ms'],['Last SRS before grant','First SRS after grant','Adjacent SRS profiles','Age of last SRS at decision'],['Selected / wideband power','Selected / wideband power','Pearson correlation','Mean age (ms)']):
+  series(a,subset,pol,'state',hom+['levy0','levy1'],k,t,'Mobility or intermittent state',y,['Static','1 km/h','2 km/h','5 km/h','Pause','Move'])
+  if 'ratio' in k:a.axhline(1,ls=':',lw=1,color='#607D8B')
+ finish(f,'srs_retention','Average by seed, 95% t intervals. Each SRS is normalized separately. Pause and Move are from the intermittent profile. These are not instantaneous PUSCH measurements.')
 def summarize_groups(ue,pr):
  sub=pick(ue,profile=pr);out=[]
  for p in ['PF','Fixed','Refined']:
