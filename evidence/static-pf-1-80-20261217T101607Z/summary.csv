@@ -1,0 +1,2 @@
+scenario,ues,warmup_s,duration_s,offered_dl_mbps,offered_ul_mbps,measured_dl_mbps,measured_ul_mbps
+static-pf-1-80,1,4,10,10.000,5.000,10.000,5.005

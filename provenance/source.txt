@@ -1,0 +1,16 @@
+f8fb5e3e435c42bd4a2938981fdf12a415ff0d85
+ ef6d722f22191eea74089966983da1f5ec1fedd4 openair2/E2AP/flexric (v2.0.0-224-gef6d722f)
+ 20de484fa9025c9c342b8b945d89a10797ec2503 openair2/E2AP/flexric/ci-scripts/common (v2.1-rc-17-g20de484)
+ openair2/LAYER2/NR_MAC_gNB/gNB_scheduler.c                    | 11 +++++++++++
+ openair2/LAYER2/NR_MAC_gNB/gNB_scheduler_auguste.c            |  2 +-
+ openair2/LAYER2/NR_MAC_gNB/gNB_scheduler_ulsch.c              |  5 +++++
+ .../LAYER2/NR_MAC_gNB/gNB_scheduler_ulsch_freqsel_policies.c  |  4 ++++
+ openair2/LAYER2/NR_MAC_gNB/nr_radio_config.c                  |  2 +-
+ 5 files changed, 22 insertions(+), 2 deletions(-)
+ffb1ec8849e65caae5af3c507e8b800dd9c5ba5325e433df40f68be497bd12f6  cmake_targets/ran_build/build/nr-softmodem
+5e92f5e5b1b828bee92f4e40bfa413f4a465760e5ea4a89eaf2fff3fada2933f  cmake_targets/ran_build/build/nr-uesoftmodem
+TW=0 N=1
+32d6185b655b48227bcc9e6a0010a2566f2f5a09ba4a77b8ddcae07164299b3c  MAC-Gyver/cmake_targets/ran_build/build/nr-softmodem
+Restored TW=1 N=2
+76218094fe841a69302f61bc5eb3d61d2a53c96c3f9920c340cc6951855bb5f1  MAC-Gyver/cmake_targets/ran_build/build/nr-softmodem
+2737523fd39a8287d9dc214ecc04889ce4b52e53fefb91037a5767743155dadc  MAC-Gyver/cmake_targets/ran_build/build/nr-uesoftmodem

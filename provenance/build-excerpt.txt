@@ -1,0 +1,98 @@
+Will compile gNB
+Will compile NR UE
+Disabling AVX512 instructions
+OPENAIR_DIR    = /oai-ran
+Running "cmake -GNinja -DAVX512=OFF ../../.."
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ccache in /usr/bin/ccache. Using ccache. CMake >= 3.4
+-- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+-- Check if /opt/asn1c/bin/asn1c supports -gen-APER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-UPER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-JER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-BER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-OER
+-- CMAKE_BUILD_TYPE is RelWithDebInfo
+-- CPU architecture is x86_64
+-- AVX512 intrinsics are OFF
+-- AVX2 intrinsics are ON
+-- GFNI intrinsics are ON
+-- Found Git: /usr/bin/git (found version "2.43.0") 
+-- Checking for module 'libconfig'
+--   Found libconfig, version 1.5
+-- Checking for module 'libcap'
+--   Package 'libcap', required by 'virtual:world', not found
+-- Checking for module 'openssl'
+--   Found openssl, version 3.0.13
+-- Found sctp: /usr/lib/x86_64-linux-gnu/libsctp.so  
+-- LTTNG support disabled
+-- No Doxygen documentation requested
+-- No Support for Aerial
+-- No Support for WLS
+-- Configuring done (2.2s)
+-- Generating done (1.1s)
+-- Build files have been written to: /oai-ran/cmake_targets/ran_build/build
+Running "cmake --build . --target  nr-softmodem nr-cuup nr-uesoftmodem params_libconfig coding rfsimulator dfts params_yaml vrtsim rf_emulator -- -j20 -j12 -k3"
+[10891/10892] Linking CXX executable nr-uesoftmodem
+[10892/10892] Linking CXX executable nr-softmodem
+BUILD SHOULD BE SUCCESSFUL
+[0/1] Re-running CMake...
+-- Found ccache in /usr/bin/ccache. Using ccache. CMake >= 3.4
+-- Check if /opt/asn1c/bin/asn1c supports -gen-APER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-UPER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-JER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-BER
+-- Check if /opt/asn1c/bin/asn1c supports -no-gen-OER
+-- CMAKE_BUILD_TYPE is RelWithDebInfo
+-- CPU architecture is x86_64
+-- AVX512 intrinsics are OFF
+-- AVX2 intrinsics are ON
+-- GFNI intrinsics are ON
+fatal: detected dubious ownership in repository at '/oai-ran'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /oai-ran
+fatal: detected dubious ownership in repository at '/oai-ran'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /oai-ran
+fatal: detected dubious ownership in repository at '/oai-ran'
+To add an exception for this directory, call:
+
+	git config --global --add safe.directory /oai-ran
+-- Checking for module 'libcap'
+--   Package 'libcap', required by 'virtual:world', not found
+-- LTTNG support disabled
+-- No Doxygen documentation requested
+-- No Support for Aerial
+-- No Support for WLS
+-- Configuring done (1.3s)
+-- Generating done (1.0s)
+-- Build files have been written to: /oai-ran/cmake_targets/ran_build/build
+[1/17] Generating LDPC cnProc header files for 128-bit SIMD
+[2/17] Generating LDPC bnProc header files for 128-bit SIMD
+[3/17] Checking validity of VCD files
+[4/17] Building C object CMakeFiles/PHY_COMMON.dir/openair1/PHY/CODING/3gpplte_sse.c.o
+[5/17] Building C object CMakeFiles/shlib_loader.dir/common/utils/load_module_shlib.c.o
+[6/17] Linking C static library executables/libsoftmodem_common.a
+[7/17] Linking C static library radio/COMMON/libradio_common.a
+[8/17] Linking C static library libPHY_COMMON.a
+[9/17] Building C object CMakeFiles/nr_dl_policies.dir/openair2/LAYER2/NR_MAC_gNB/gNB_scheduler_auguste.c.o
+[10/17] Building C object CMakeFiles/nr_dl_policies.dir/openair2/LAYER2/NR_MAC_gNB/gNB_scheduler_ulsch_freqsel_policies.c.o
+[11/17] Linking C static library libnr_dl_policies.a
+[12/17] Building C object CMakeFiles/nr-uesoftmodem.dir/executables/nr-uesoftmodem.c.o
+[13/17] Building C object CMakeFiles/L2_NR.dir/openair2/LAYER2/NR_MAC_gNB/nr_radio_config.c.o
+[14/17] Building C object CMakeFiles/nr-softmodem.dir/executables/nr-softmodem.c.o
+[15/17] Linking CXX static library libL2_NR.a
+[16/17] Linking CXX executable nr-uesoftmodem
+[17/17] Linking CXX executable nr-softmodem

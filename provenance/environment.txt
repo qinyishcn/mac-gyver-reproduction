@@ -1,0 +1,37 @@
+Ubuntu 26.04 / WSL2, Docker Engine
+Docker version 29.1.3, build 29.1.3-0ubuntu4.1
+Docker Compose version 2.40.3+ds1-0ubuntu1
+Architecture:                         x86_64
+CPU(s):                               20
+Model name:                           13th Gen Intel(R) Core(TM) i5-13600K
+MemTotal:       16227492 kB
+SwapTotal:       4194304 kB
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake version 3.28.3
+1.11.1
+ASN.1 Compiler, v0.9.29
+iproute2	6.1.0-1ubuntu6.4
+libblas-dev:amd64	3.12.0-3build1.1
+libconfig-dev:amd64	1.5-0.4build2
+libconfig-doc	1.5-0.4build2
+libconfig9:amd64	1.5-0.4build2
+liblapacke-dev:amd64	3.12.0-3build1.1
+libsctp-dev:amd64	1.0.19+dfsg-2build1
+libsctp1:amd64	1.0.19+dfsg-2build1
+libssl-dev:amd64	3.0.13-0ubuntu3.16
+libyaml-0-2:amd64	0.2.5-1build1
+libyaml-cpp-dev:amd64	0.8.0+dfsg-6build1
+libyaml-cpp0.8:amd64	0.8.0+dfsg-6build1
+libyaml-dev:amd64	0.2.5-1build1
+mgen	5.02.b+dfsg1-2.2build2
+mg-local:ran
+sha256:e83aa4ebb1df56e19edb5fe3a172c688331df6eef919c89a619408c143bb965f ["mg-local@sha256:e83aa4ebb1df56e19edb5fe3a172c688331df6eef919c89a619408c143bb965f"]
+mysql:8.0
+sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b ["mysql@sha256:7dcddc01f13bab2f15cde676d44d01f61fc9f99fe7785e86196dfc07d358ae2b"]
+oaisoftwarealliance/oai-amf:v2.1.10
+sha256:af649216e7e36957782267fdb303aacd1ff0d9d704624aff18a88763dae5e89d ["oaisoftwarealliance/oai-amf@sha256:af649216e7e36957782267fdb303aacd1ff0d9d704624aff18a88763dae5e89d"]
+oaisoftwarealliance/oai-smf:v2.1.10
+sha256:7a931cdbd7ba777e0f28dbcfc65522b5a200f70374ab6da18632043c56db4293 ["oaisoftwarealliance/oai-smf@sha256:7a931cdbd7ba777e0f28dbcfc65522b5a200f70374ab6da18632043c56db4293"]
+oaisoftwarealliance/oai-upf:v2.1.10
+sha256:d903023a6f1aeb12b8ffb9500bedbe471f5703062f658e90bd55fe1bb12117a4 ["oaisoftwarealliance/oai-upf@sha256:d903023a6f1aeb12b8ffb9500bedbe471f5703062f658e90bd55fe1bb12117a4"]

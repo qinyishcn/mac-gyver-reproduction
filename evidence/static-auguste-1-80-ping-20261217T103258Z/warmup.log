@@ -1,0 +1,55 @@
+PING 12.1.1.2 (12.1.1.2) 300(328) bytes of data.
+[1797503578.860265] 308 bytes from 12.1.1.2: icmp_seq=1 ttl=63 time=3.99 ms
+[1797503578.914762] 308 bytes from 12.1.1.2: icmp_seq=2 ttl=63 time=5.39 ms
+[1797503578.964797] 308 bytes from 12.1.1.2: icmp_seq=3 ttl=63 time=1.89 ms
+[1797503579.019764] 308 bytes from 12.1.1.2: icmp_seq=4 ttl=63 time=2.85 ms
+[1797503579.074751] 308 bytes from 12.1.1.2: icmp_seq=5 ttl=63 time=3.87 ms
+[1797503579.130018] 308 bytes from 12.1.1.2: icmp_seq=6 ttl=63 time=5.00 ms
+[1797503579.179781] 308 bytes from 12.1.1.2: icmp_seq=7 ttl=63 time=1.63 ms
+[1797503579.234747] 308 bytes from 12.1.1.2: icmp_seq=8 ttl=63 time=2.83 ms
+[1797503579.289767] 308 bytes from 12.1.1.2: icmp_seq=9 ttl=63 time=3.89 ms
+[1797503579.344767] 308 bytes from 12.1.1.2: icmp_seq=10 ttl=63 time=4.87 ms
+[1797503579.399801] 308 bytes from 12.1.1.2: icmp_seq=11 ttl=63 time=5.90 ms
+[1797503579.449739] 308 bytes from 12.1.1.2: icmp_seq=12 ttl=63 time=1.81 ms
+[1797503579.504761] 308 bytes from 12.1.1.2: icmp_seq=13 ttl=63 time=2.86 ms
+[1797503579.559738] 308 bytes from 12.1.1.2: icmp_seq=14 ttl=63 time=3.87 ms
+[1797503579.614914] 308 bytes from 12.1.1.2: icmp_seq=15 ttl=63 time=4.91 ms
+[1797503579.664747] 308 bytes from 12.1.1.2: icmp_seq=16 ttl=63 time=1.70 ms
+[1797503579.719725] 308 bytes from 12.1.1.2: icmp_seq=17 ttl=63 time=2.82 ms
+[1797503579.774776] 308 bytes from 12.1.1.2: icmp_seq=18 ttl=63 time=3.94 ms
+[1797503579.829751] 308 bytes from 12.1.1.2: icmp_seq=19 ttl=63 time=4.86 ms
+[1797503579.884782] 308 bytes from 12.1.1.2: icmp_seq=20 ttl=63 time=5.89 ms
+[1797503579.940265] 308 bytes from 12.1.1.2: icmp_seq=21 ttl=63 time=7.37 ms
+[1797503580.000333] 308 bytes from 12.1.1.2: icmp_seq=22 ttl=63 time=13.9 ms
+[1797503580.059328] 308 bytes from 12.1.1.2: icmp_seq=23 ttl=63 time=19.8 ms
+[1797503580.109248] 308 bytes from 12.1.1.2: icmp_seq=24 ttl=63 time=15.8 ms
+[1797503580.164386] 308 bytes from 12.1.1.2: icmp_seq=25 ttl=63 time=17.0 ms
+[1797503580.219272] 308 bytes from 12.1.1.2: icmp_seq=26 ttl=63 time=18.8 ms
+[1797503580.274289] 308 bytes from 12.1.1.2: icmp_seq=27 ttl=63 time=20.7 ms
+[1797503580.324296] 308 bytes from 12.1.1.2: icmp_seq=28 ttl=63 time=16.9 ms
+[1797503580.379299] 308 bytes from 12.1.1.2: icmp_seq=29 ttl=63 time=17.9 ms
+[1797503580.434295] 308 bytes from 12.1.1.2: icmp_seq=30 ttl=63 time=18.9 ms
+[1797503580.489271] 308 bytes from 12.1.1.2: icmp_seq=31 ttl=63 time=19.9 ms
+[1797503580.544321] 308 bytes from 12.1.1.2: icmp_seq=32 ttl=63 time=20.9 ms
+[1797503580.604314] 308 bytes from 12.1.1.2: icmp_seq=33 ttl=63 time=26.9 ms
+[1797503580.659321] 308 bytes from 12.1.1.2: icmp_seq=34 ttl=63 time=27.9 ms
+[1797503580.714303] 308 bytes from 12.1.1.2: icmp_seq=35 ttl=63 time=28.9 ms
+[1797503580.764282] 308 bytes from 12.1.1.2: icmp_seq=36 ttl=63 time=24.7 ms
+[1797503580.809328] 308 bytes from 12.1.1.2: icmp_seq=37 ttl=63 time=15.9 ms
+[1797503580.864380] 308 bytes from 12.1.1.2: icmp_seq=38 ttl=63 time=16.9 ms
+[1797503580.919336] 308 bytes from 12.1.1.2: icmp_seq=39 ttl=63 time=17.8 ms
+[1797503580.974336] 308 bytes from 12.1.1.2: icmp_seq=40 ttl=63 time=18.9 ms
+[1797503581.029294] 308 bytes from 12.1.1.2: icmp_seq=41 ttl=63 time=19.8 ms
+[1797503581.079268] 308 bytes from 12.1.1.2: icmp_seq=42 ttl=63 time=15.9 ms
+[1797503581.134298] 308 bytes from 12.1.1.2: icmp_seq=43 ttl=63 time=16.9 ms
+[1797503581.189317] 308 bytes from 12.1.1.2: icmp_seq=44 ttl=63 time=17.9 ms
+[1797503581.244278] 308 bytes from 12.1.1.2: icmp_seq=45 ttl=63 time=18.8 ms
+[1797503581.299295] 308 bytes from 12.1.1.2: icmp_seq=46 ttl=63 time=19.9 ms
+[1797503581.349346] 308 bytes from 12.1.1.2: icmp_seq=47 ttl=63 time=15.9 ms
+[1797503581.404309] 308 bytes from 12.1.1.2: icmp_seq=48 ttl=63 time=16.8 ms
+[1797503581.459339] 308 bytes from 12.1.1.2: icmp_seq=49 ttl=63 time=17.9 ms
+[1797503581.514270] 308 bytes from 12.1.1.2: icmp_seq=50 ttl=63 time=18.8 ms
+
+--- 12.1.1.2 ping statistics ---
+50 packets transmitted, 50 received, 0% packet loss, time 2639ms
+rtt min/avg/max/mdev = 1.631/12.782/28.865/8.087 ms

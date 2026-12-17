@@ -1,0 +1,6 @@
+static-pf-1-80-20261217T101443Z (excluded)
+scenario,ues,warmup_s,duration_s,offered_dl_mbps,offered_ul_mbps,measured_dl_mbps,measured_ul_mbps
+static-pf-1-80,1,4,10,10.000,5.000,9.860,0.000
+invalid: a throughput direction delivered no traffic
+mg-gnb  | 391.140221 [MAC]    E [MACEMU] freeze: slot 181.17 late by 47977 us (>= 1 slot)
+mg-gnb  | 423.260269 [NR_MAC] W  326.13 UE a72f: Detected UL Failure on PUSCH after 10 PUSCH DTX, stopping scheduling

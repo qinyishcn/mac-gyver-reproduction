@@ -1,0 +1,2 @@
+scenario,ues,warmup_s,duration_s,offered_dl_mbps,offered_ul_mbps,measured_dl_mbps,measured_ul_mbps
+mixed-refined-32-110,32,8,20,9.984,59.904,9.984,4.736
