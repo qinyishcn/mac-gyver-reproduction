@@ -1,0 +1,8 @@
+C assertions passed
+Raw reparse verified: 115 networks, 546 identical uncompressed CSV files.
+Audited 1460 policy windows
+8022 raw files
+1460 policy windows, 115 network groups, 1067745 sets
+Verified 1460 windows, 1067745 sets, 434 TSR contrasts, 115 networks
+Pre-existing lab trees: 84123 checksums passed
+Confirmed all 115 plans and 345 AI Burst windows with 51 distinct word counts per user.
