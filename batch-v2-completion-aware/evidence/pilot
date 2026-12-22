@@ -1,0 +1,26 @@
+Tue Dec 22 10:27:06 2026 pilot-1-0 rr-A ready 0 True notices 106 segments 190
+Tue Dec 22 10:27:13 2026 pilot-1-0 rr-B ready 1 True notices 106 segments 106
+Tue Dec 22 10:27:20 2026 pilot-1-0 rr-C ready 0 True notices 106 segments 145
+Tue Dec 22 10:27:27 2026 pilot-1-0 rr-D ready 1 True notices 106 segments 133
+Tue Dec 22 10:27:30 2026 pilot-1-0 periodic-B ready 1 True notices 152 segments 153
+Tue Dec 22 10:27:33 2026 pilot-1-0 periodic-C ready 0 True notices 152 segments 238
+Tue Dec 22 10:27:36 2026 pilot-1-0 periodic-D ready 1 True notices 152 segments 153
+Tue Dec 22 10:27:39 2026 pilot-1-0 periodic-A ready 0 True notices 152 segments 234
+Tue Dec 22 10:27:48 2026 pilot-1-0 edge-C ready 0 True notices 306 segments 365
+Tue Dec 22 10:27:56 2026 pilot-1-0 edge-D ready 1 True notices 306 segments 363
+Tue Dec 22 10:28:04 2026 pilot-1-0 edge-A ready 0 True notices 306 segments 459
+Tue Dec 22 10:28:13 2026 pilot-1-0 edge-B ready 1 True notices 306 segments 393
+PASS pilot-1-0 12 windows 12626 grants, 4 unmatched
+Tue Dec 22 10:28:58 2026 pilot-10-0 rr-A ready 0 True notices 1060 segments 1991
+Tue Dec 22 10:29:05 2026 pilot-10-0 rr-B ready 10 True notices 1060 segments 1074
+Tue Dec 22 10:29:11 2026 pilot-10-0 rr-C ready 0 True notices 1060 segments 1575
+Tue Dec 22 10:29:18 2026 pilot-10-0 rr-D ready 10 True notices 1060 segments 1148
+Tue Dec 22 10:29:22 2026 pilot-10-0 periodic-B ready 10 True notices 1517 segments 1777
+Tue Dec 22 10:29:25 2026 pilot-10-0 periodic-C ready 0 True notices 1517 segments 2313
+Tue Dec 22 10:29:28 2026 pilot-10-0 periodic-D ready 10 True notices 1517 segments 1672
+Tue Dec 22 10:29:31 2026 pilot-10-0 periodic-A ready 0 True notices 1517 segments 2535
+Tue Dec 22 10:29:40 2026 pilot-10-0 edge-C ready 0 True notices 3060 segments 3765
+Tue Dec 22 10:29:48 2026 pilot-10-0 edge-D ready 10 True notices 3060 segments 3441
+Tue Dec 22 10:29:56 2026 pilot-10-0 edge-A ready 0 True notices 3060 segments 4713
+Tue Dec 22 10:30:04 2026 pilot-10-0 edge-B ready 10 True notices 3060 segments 3999
+PASS pilot-10-0 12 windows 66768 grants, 38 unmatched

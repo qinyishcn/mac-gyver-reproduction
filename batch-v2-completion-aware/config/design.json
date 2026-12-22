@@ -1,0 +1,1 @@
+{"ul_ms":10,"eta":0.95,"end_ms":{"rr":20,"edge":35,"periodic":10},"ue":[1,3,5,7,9,10],"rep":[0,1,2,3,4],"period":{"rr":0.053,"edge":0.045,"periodic":0.010309278350515464},"warm":{"rr":55,"edge":102,"periodic":97},"target_per_repeat":2050,"drain_s":0.45,"order":"ABCD"}

@@ -1,0 +1,6 @@
+p-1-0 rr-PF-0 ready: 0 ok: True
+p-1-0 rr-12-0 ready: 1 ok: True
+p-1-0 periodic-PF-0 ready: 0 ok: True
+p-1-0 periodic-12-0 ready: 1 ok: True
+p-1-0 edge-PF-0 ready: 0 ok: True
+p-1-0 edge-12-0 ready: 1 ok: True

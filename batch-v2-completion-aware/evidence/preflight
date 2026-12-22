@@ -1,0 +1,48 @@
+pilot-1-0 rr A True 106 106 1 0 209
+pilot-1-0 rr B True 106 106 176 1425 1463
+pilot-1-0 rr C True 106 106 2 0 158
+pilot-1-0 rr D True 106 106 186 1545 1580
+pilot-1-0 periodic B True 152 152 131 1049 1066
+pilot-1-0 periodic C True 152 152 111 0 206
+pilot-1-0 periodic D True 152 152 137 944 964
+pilot-1-0 periodic A True 152 152 37 0 189
+pilot-1-0 edge C True 153 153 55 0 361
+pilot-1-0 edge D True 153 153 143 3059 3158
+pilot-1-0 edge A True 153 153 88 0 447
+pilot-1-0 edge B True 153 153 226 2711 2825
+1 allocated % 0.364 multi-candidate rows 0
+2 allocated % 3.724 multi-candidate rows 0
+3 allocated % 0.786 multi-candidate rows 0
+4 allocated % 3.908 multi-candidate rows 0
+5 allocated % 6.439 multi-candidate rows 0
+6 allocated % 0.692 multi-candidate rows 0
+7 allocated % 5.729 multi-candidate rows 0
+8 allocated % 0.453 multi-candidate rows 0
+9 allocated % 0.829 multi-candidate rows 0
+10 allocated % 6.492 multi-candidate rows 0
+11 allocated % 0.835 multi-candidate rows 0
+12 allocated % 4.986 multi-candidate rows 0
+pilot-10-0 rr A True 1060 1060 158 0 2318
+pilot-10-0 rr B True 1060 1060 1677 6502 7532
+pilot-10-0 rr C True 1060 1060 152 0 1845
+pilot-10-0 rr D True 1060 1060 1813 5879 6630
+pilot-10-0 periodic B True 1517 1517 1477 3412 4538
+pilot-10-0 periodic C True 1517 1517 990 0 2088
+pilot-10-0 periodic D True 1517 1517 1354 3200 4085
+pilot-10-0 periodic A True 1517 1517 1749 0 2540
+pilot-10-0 edge C True 1530 1530 674 0 4193
+pilot-10-0 edge D True 1530 1530 2190 9327 12028
+pilot-10-0 edge A True 1530 1530 542 0 5732
+pilot-10-0 edge B True 1530 1530 2867 10056 13239
+1 allocated % 3.946 multi-candidate rows 1911
+2 allocated % 20.591 multi-candidate rows 6926
+3 allocated % 7.51 multi-candidate rows 1312
+4 allocated % 17.464 multi-candidate rows 6821
+5 allocated % 25.436 multi-candidate rows 5872
+6 allocated % 9.33 multi-candidate rows 2516
+7 allocated % 23.076 multi-candidate rows 5982
+8 allocated % 9.907 multi-candidate rows 3606
+9 allocated % 10.59 multi-candidate rows 4832
+10 allocated % 25.888 multi-candidate rows 13503
+11 allocated % 10.09 multi-candidate rows 5884
+12 allocated % 23.756 multi-candidate rows 13701

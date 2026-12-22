@@ -1,0 +1,411 @@
+config/design.json: OK
+MAC-Gyver/cmake_targets/ran_build/build/nr-uesoftmodem: OK
+MAC-Gyver/cmake_targets/ran_build/build/nr-softmodem: OK
+Tue Dec 22 10:32:27 2026 formal-1-0 rr-A ready 0 True notices 2105 segments 3187
+Tue Dec 22 10:34:22 2026 formal-1-0 rr-B ready 1 True notices 2105 segments 2107
+Tue Dec 22 10:36:16 2026 formal-1-0 rr-C ready 0 True notices 2105 segments 3169
+Tue Dec 22 10:38:11 2026 formal-1-0 rr-D ready 1 True notices 2105 segments 2133
+Tue Dec 22 10:38:34 2026 formal-1-0 periodic-B ready 1 True notices 2151 segments 2176
+Tue Dec 22 10:38:58 2026 formal-1-0 periodic-C ready 0 True notices 2151 segments 2985
+Tue Dec 22 10:39:22 2026 formal-1-0 periodic-D ready 1 True notices 2151 segments 2181
+Tue Dec 22 10:39:45 2026 formal-1-0 periodic-A ready 0 True notices 2151 segments 2975
+Tue Dec 22 10:41:26 2026 formal-1-0 edge-C ready 0 True notices 4386 segments 4458
+Tue Dec 22 10:43:06 2026 formal-1-0 edge-D ready 1 False notices 4386 segments 4925
+Tue Dec 22 10:44:46 2026 formal-1-0 edge-A ready 0 True notices 4386 segments 6579
+Tue Dec 22 10:46:25 2026 formal-1-0 edge-B ready 1 True notices 4386 segments 5231
+PASS formal-1-0 12 windows 92085 grants, 9 unmatched
+Tue Dec 22 10:47:36 2026 formal-3-0 rr-A ready 0 True notices 2217 segments 3749
+Tue Dec 22 10:48:17 2026 formal-3-0 rr-B ready 3 True notices 2217 segments 2271
+Tue Dec 22 10:48:58 2026 formal-3-0 rr-C ready 0 True notices 2217 segments 3498
+Tue Dec 22 10:49:39 2026 formal-3-0 rr-D ready 3 True notices 2217 segments 2318
+Tue Dec 22 10:49:48 2026 formal-3-0 periodic-B ready 3 True notices 2354 segments 2602
+Tue Dec 22 10:49:58 2026 formal-3-0 periodic-C ready 0 True notices 2354 segments 3435
+Tue Dec 22 10:50:08 2026 formal-3-0 periodic-D ready 3 True notices 2354 segments 2545
+Tue Dec 22 10:50:17 2026 formal-3-0 periodic-A ready 0 True notices 2354 segments 3612
+Tue Dec 22 10:50:56 2026 formal-3-0 edge-C ready 0 True notices 4896 segments 5034
+Tue Dec 22 10:51:34 2026 formal-3-0 edge-D ready 3 True notices 4896 segments 5720
+Tue Dec 22 10:52:12 2026 formal-3-0 edge-A ready 0 True notices 4896 segments 7348
+Tue Dec 22 10:52:50 2026 formal-3-0 edge-B ready 3 True notices 4896 segments 6502
+PASS formal-3-0 12 windows 118079 grants, 20 unmatched
+Tue Dec 22 10:53:50 2026 formal-5-0 rr-A ready 0 True notices 2325 segments 3841
+Tue Dec 22 10:54:17 2026 formal-5-0 rr-B ready 5 True notices 2325 segments 2370
+Tue Dec 22 10:54:43 2026 formal-5-0 rr-C ready 0 True notices 2325 segments 3750
+Tue Dec 22 10:55:09 2026 formal-5-0 rr-D ready 5 True notices 2325 segments 2388
+Tue Dec 22 10:55:16 2026 formal-5-0 periodic-B ready 5 True notices 2554 segments 2789
+Tue Dec 22 10:55:23 2026 formal-5-0 periodic-C ready 0 True notices 2554 segments 3854
+Tue Dec 22 10:55:30 2026 formal-5-0 periodic-D ready 5 True notices 2554 segments 2747
+Tue Dec 22 10:55:37 2026 formal-5-0 periodic-A ready 0 True notices 2554 segments 3901
+Tue Dec 22 10:56:04 2026 formal-5-0 edge-C ready 0 True notices 5610 segments 6229
+Tue Dec 22 10:56:30 2026 formal-5-0 edge-D ready 5 False notices 5610 segments 6537
+Tue Dec 22 10:56:57 2026 formal-5-0 edge-A ready 0 True notices 5610 segments 8438
+Tue Dec 22 10:57:23 2026 formal-5-0 edge-B ready 5 True notices 5610 segments 7276
+PASS formal-5-0 12 windows 121211 grants, 24 unmatched
+Tue Dec 22 10:58:17 2026 formal-7-0 rr-A ready 0 True notices 2436 segments 4126
+Tue Dec 22 10:58:37 2026 formal-7-0 rr-B ready 7 True notices 2436 segments 2464
+Tue Dec 22 10:58:57 2026 formal-7-0 rr-C ready 0 True notices 2436 segments 3854
+Tue Dec 22 10:59:17 2026 formal-7-0 rr-D ready 7 True notices 2436 segments 2532
+Tue Dec 22 10:59:23 2026 formal-7-0 periodic-B ready 7 True notices 2756 segments 3196
+Tue Dec 22 10:59:28 2026 formal-7-0 periodic-C ready 0 True notices 2755 segments 4048
+Tue Dec 22 10:59:34 2026 formal-7-0 periodic-D ready 7 True notices 2756 segments 3054
+Tue Dec 22 10:59:40 2026 formal-7-0 periodic-A ready 0 True notices 2756 segments 4335
+Tue Dec 22 11:00:00 2026 formal-7-0 edge-C ready 0 True notices 5712 segments 6591
+Tue Dec 22 11:00:19 2026 formal-7-0 edge-D ready 7 True notices 5712 segments 6841
+Tue Dec 22 11:00:39 2026 formal-7-0 edge-A ready 0 True notices 5712 segments 8758
+Tue Dec 22 11:00:59 2026 formal-7-0 edge-B ready 7 True notices 5712 segments 7735
+PASS formal-7-0 12 windows 121299 grants, 38 unmatched
+Tue Dec 22 11:01:57 2026 formal-9-0 rr-A ready 0 True notices 2547 segments 4399
+Tue Dec 22 11:02:13 2026 formal-9-0 rr-B ready 9 True notices 2547 segments 2593
+Tue Dec 22 11:02:30 2026 formal-9-0 rr-C ready 0 True notices 2547 segments 3875
+Tue Dec 22 11:02:46 2026 formal-9-0 rr-D ready 9 True notices 2547 segments 2657
+Tue Dec 22 11:02:51 2026 formal-9-0 periodic-B ready 9 True notices 2959 segments 3457
+Tue Dec 22 11:02:56 2026 formal-9-0 periodic-C ready 0 True notices 2959 segments 4109
+Tue Dec 22 11:03:01 2026 formal-9-0 periodic-D ready 9 True notices 2959 segments 3244
+Tue Dec 22 11:03:06 2026 formal-9-0 periodic-A ready 0 True notices 2958 segments 4547
+Tue Dec 22 11:03:24 2026 formal-9-0 edge-C ready 0 True notices 6426 segments 7120
+Tue Dec 22 11:03:41 2026 formal-9-0 edge-D ready 9 False notices 6426 segments 7294
+Tue Dec 22 11:03:59 2026 formal-9-0 edge-A ready 0 True notices 6426 segments 10003
+Tue Dec 22 11:04:16 2026 formal-9-0 edge-B ready 9 True notices 6426 segments 8694
+PASS formal-9-0 12 windows 134536 grants, 35 unmatched
+Tue Dec 22 11:05:10 2026 formal-10-0 rr-A ready 0 True notices 2600 segments 4501
+Tue Dec 22 11:05:25 2026 formal-10-0 rr-B ready 10 True notices 2600 segments 2626
+Tue Dec 22 11:05:40 2026 formal-10-0 rr-C ready 0 True notices 2600 segments 3899
+Tue Dec 22 11:05:55 2026 formal-10-0 rr-D ready 10 True notices 2600 segments 2690
+Tue Dec 22 11:06:00 2026 formal-10-0 periodic-B ready 10 True notices 3058 segments 3601
+Tue Dec 22 11:06:05 2026 formal-10-0 periodic-C ready 0 True notices 3057 segments 4199
+Tue Dec 22 11:06:10 2026 formal-10-0 periodic-D ready 10 True notices 3057 segments 3404
+Tue Dec 22 11:06:14 2026 formal-10-0 periodic-A ready 0 True notices 3057 segments 4450
+Tue Dec 22 11:06:32 2026 formal-10-0 edge-C ready 0 True notices 7140 segments 8217
+Tue Dec 22 11:06:50 2026 formal-10-0 edge-D ready 10 True notices 7140 segments 8047
+Tue Dec 22 11:07:07 2026 formal-10-0 edge-A ready 0 True notices 7140 segments 10937
+Tue Dec 22 11:07:24 2026 formal-10-0 edge-B ready 10 True notices 7140 segments 9356
+PASS formal-10-0 12 windows 137580 grants, 39 unmatched
+Tue Dec 22 11:09:44 2026 formal-1-1 rr-B ready 1 True notices 2105 segments 2132
+Tue Dec 22 11:11:39 2026 formal-1-1 rr-C ready 0 True notices 2105 segments 3160
+Tue Dec 22 11:13:33 2026 formal-1-1 rr-D ready 1 True notices 2105 segments 2133
+Tue Dec 22 11:15:28 2026 formal-1-1 rr-A ready 0 True notices 2105 segments 3169
+Tue Dec 22 11:15:51 2026 formal-1-1 periodic-C ready 0 True notices 2151 segments 3030
+Tue Dec 22 11:16:15 2026 formal-1-1 periodic-D ready 1 True notices 2151 segments 2215
+Tue Dec 22 11:16:39 2026 formal-1-1 periodic-A ready 0 True notices 2151 segments 3064
+Tue Dec 22 11:17:02 2026 formal-1-1 periodic-B ready 1 True notices 2151 segments 2211
+Tue Dec 22 11:18:43 2026 formal-1-1 edge-D ready 1 True notices 4386 segments 4500
+Tue Dec 22 11:20:23 2026 formal-1-1 edge-A ready 0 True notices 4386 segments 6584
+Tue Dec 22 11:22:03 2026 formal-1-1 edge-B ready 1 True notices 4386 segments 5054
+Tue Dec 22 11:23:43 2026 formal-1-1 edge-C ready 0 True notices 4386 segments 4892
+PASS formal-1-1 12 windows 96569 grants, 8 unmatched
+Tue Dec 22 11:24:52 2026 formal-3-1 rr-B ready 3 True notices 2217 segments 2308
+Tue Dec 22 11:25:33 2026 formal-3-1 rr-C ready 0 True notices 2217 segments 3507
+Tue Dec 22 11:26:13 2026 formal-3-1 rr-D ready 3 True notices 2217 segments 2306
+Tue Dec 22 11:26:55 2026 formal-3-1 rr-A ready 0 True notices 2217 segments 3725
+Tue Dec 22 11:27:04 2026 formal-3-1 periodic-C ready 0 True notices 2354 segments 3549
+Tue Dec 22 11:27:14 2026 formal-3-1 periodic-D ready 3 True notices 2354 segments 2633
+Tue Dec 22 11:27:24 2026 formal-3-1 periodic-A ready 0 True notices 2354 segments 3732
+Tue Dec 22 11:27:33 2026 formal-3-1 periodic-B ready 3 True notices 2354 segments 2653
+Tue Dec 22 11:28:12 2026 formal-3-1 edge-D ready 3 True notices 4896 segments 6124
+Tue Dec 22 11:28:50 2026 formal-3-1 edge-A ready 0 True notices 4896 segments 7552
+Tue Dec 22 11:29:28 2026 formal-3-1 edge-B ready 3 True notices 4896 segments 6784
+Tue Dec 22 11:30:06 2026 formal-3-1 edge-C ready 0 True notices 4896 segments 5721
+PASS formal-3-1 12 windows 120588 grants, 20 unmatched
+Tue Dec 22 11:31:07 2026 formal-5-1 rr-B ready 5 True notices 2325 segments 2403
+Tue Dec 22 11:31:33 2026 formal-5-1 rr-C ready 0 True notices 2325 segments 3700
+Tue Dec 22 11:31:59 2026 formal-5-1 rr-D ready 5 True notices 2325 segments 2386
+Tue Dec 22 11:32:25 2026 formal-5-1 rr-A ready 0 True notices 2325 segments 3815
+Tue Dec 22 11:32:32 2026 formal-5-1 periodic-C ready 0 True notices 2554 segments 3878
+Tue Dec 22 11:32:39 2026 formal-5-1 periodic-D ready 5 True notices 2554 segments 2848
+Tue Dec 22 11:32:46 2026 formal-5-1 periodic-A ready 0 True notices 2554 segments 4029
+Tue Dec 22 11:32:53 2026 formal-5-1 periodic-B ready 5 True notices 2554 segments 2865
+Tue Dec 22 11:33:20 2026 formal-5-1 edge-D ready 5 True notices 5610 segments 7140
+Tue Dec 22 11:33:47 2026 formal-5-1 edge-A ready 0 True notices 5610 segments 8625
+Tue Dec 22 11:34:13 2026 formal-5-1 edge-B ready 5 True notices 5610 segments 8036
+Tue Dec 22 11:34:40 2026 formal-5-1 edge-C ready 0 True notices 5610 segments 6297
+PASS formal-5-1 12 windows 122299 grants, 24 unmatched
+Tue Dec 22 11:35:34 2026 formal-7-1 rr-B ready 7 True notices 2436 segments 2509
+Tue Dec 22 11:35:54 2026 formal-7-1 rr-C ready 0 True notices 2436 segments 3839
+Tue Dec 22 11:36:14 2026 formal-7-1 rr-D ready 7 True notices 2436 segments 2543
+Tue Dec 22 11:36:34 2026 formal-7-1 rr-A ready 0 True notices 2436 segments 4254
+Tue Dec 22 11:36:40 2026 formal-7-1 periodic-C ready 0 True notices 2756 segments 3942
+Tue Dec 22 11:36:45 2026 formal-7-1 periodic-D ready 7 True notices 2756 segments 3065
+Tue Dec 22 11:36:51 2026 formal-7-1 periodic-A ready 0 True notices 2756 segments 4342
+Tue Dec 22 11:36:57 2026 formal-7-1 periodic-B ready 7 True notices 2756 segments 3184
+Tue Dec 22 11:37:17 2026 formal-7-1 edge-D ready 7 False notices 5712 segments 7158
+Tue Dec 22 11:37:37 2026 formal-7-1 edge-A ready 0 True notices 5712 segments 8889
+Tue Dec 22 11:37:56 2026 formal-7-1 edge-B ready 7 True notices 5712 segments 8163
+Tue Dec 22 11:38:16 2026 formal-7-1 edge-C ready 0 True notices 5712 segments 6661
+PASS formal-7-1 12 windows 122429 grants, 34 unmatched
+Tue Dec 22 11:39:11 2026 formal-9-1 rr-B ready 9 True notices 2547 segments 2628
+Tue Dec 22 11:39:27 2026 formal-9-1 rr-C ready 0 True notices 2547 segments 3819
+Tue Dec 22 11:39:43 2026 formal-9-1 rr-D ready 9 True notices 2547 segments 2656
+Tue Dec 22 11:40:00 2026 formal-9-1 rr-A ready 0 True notices 2547 segments 4330
+Tue Dec 22 11:40:05 2026 formal-9-1 periodic-C ready 0 True notices 2958 segments 4061
+Tue Dec 22 11:40:10 2026 formal-9-1 periodic-D ready 9 True notices 2959 segments 3228
+Tue Dec 22 11:40:15 2026 formal-9-1 periodic-A ready 0 True notices 2959 segments 4579
+Tue Dec 22 11:40:20 2026 formal-9-1 periodic-B ready 9 True notices 2958 segments 3493
+Tue Dec 22 11:40:38 2026 formal-9-1 edge-D ready 9 True notices 6426 segments 8092
+Tue Dec 22 11:40:55 2026 formal-9-1 edge-A ready 0 True notices 6426 segments 10037
+Tue Dec 22 11:41:12 2026 formal-9-1 edge-B ready 9 True notices 6426 segments 8558
+Tue Dec 22 11:41:30 2026 formal-9-1 edge-C ready 0 True notices 6426 segments 7490
+PASS formal-9-1 12 windows 131455 grants, 46 unmatched
+Tue Dec 22 11:42:29 2026 formal-10-1 rr-B ready 10 True notices 2600 segments 2692
+Tue Dec 22 11:42:44 2026 formal-10-1 rr-C ready 0 True notices 2600 segments 3944
+Tue Dec 22 11:42:59 2026 formal-10-1 rr-D ready 10 True notices 2600 segments 2703
+Tue Dec 22 11:43:14 2026 formal-10-1 rr-A ready 0 True notices 2600 segments 4378
+Tue Dec 22 11:43:19 2026 formal-10-1 periodic-C ready 0 True notices 3057 segments 4113
+Tue Dec 22 11:43:24 2026 formal-10-1 periodic-D ready 10 True notices 3056 segments 3368
+Tue Dec 22 11:43:28 2026 formal-10-1 periodic-A ready 0 True notices 3057 segments 4556
+Tue Dec 22 11:43:33 2026 formal-10-1 periodic-B ready 10 True notices 3057 segments 3601
+Tue Dec 22 11:43:51 2026 formal-10-1 edge-D ready 10 True notices 7140 segments 8283
+Tue Dec 22 11:44:09 2026 formal-10-1 edge-A ready 0 True notices 7140 segments 11024
+Tue Dec 22 11:44:26 2026 formal-10-1 edge-B ready 10 True notices 7140 segments 9562
+Tue Dec 22 11:44:43 2026 formal-10-1 edge-C ready 0 True notices 7140 segments 8183
+PASS formal-10-1 12 windows 137256 grants, 40 unmatched
+Tue Dec 22 11:47:06 2026 formal-1-2 rr-C ready 0 True notices 2105 segments 3184
+Tue Dec 22 11:49:00 2026 formal-1-2 rr-D ready 1 True notices 2105 segments 2133
+Tue Dec 22 11:50:55 2026 formal-1-2 rr-A ready 0 True notices 2105 segments 3165
+Tue Dec 22 11:52:49 2026 formal-1-2 rr-B ready 1 True notices 2105 segments 2105
+Tue Dec 22 11:53:13 2026 formal-1-2 periodic-D ready 1 True notices 2151 segments 2217
+Tue Dec 22 11:53:37 2026 formal-1-2 periodic-A ready 0 True notices 2151 segments 2978
+Tue Dec 22 11:54:01 2026 formal-1-2 periodic-B ready 1 True notices 2151 segments 2203
+Tue Dec 22 11:54:24 2026 formal-1-2 periodic-C ready 0 True notices 2151 segments 2981
+Tue Dec 22 11:56:05 2026 formal-1-2 edge-A ready 0 True notices 4386 segments 6600
+Tue Dec 22 11:57:45 2026 formal-1-2 edge-B ready 1 True notices 4386 segments 4912
+Tue Dec 22 11:59:25 2026 formal-1-2 edge-C ready 0 True notices 4386 segments 4875
+Tue Dec 22 12:01:04 2026 formal-1-2 edge-D ready 1 True notices 4386 segments 4780
+PASS formal-1-2 12 windows 95058 grants, 13 unmatched
+Tue Dec 22 12:02:15 2026 formal-3-2 rr-C ready 0 True notices 2217 segments 3590
+Tue Dec 22 12:02:56 2026 formal-3-2 rr-D ready 3 True notices 2217 segments 2313
+Tue Dec 22 12:03:37 2026 formal-3-2 rr-A ready 0 True notices 2217 segments 3632
+Tue Dec 22 12:04:18 2026 formal-3-2 rr-B ready 3 False notices 2217 segments 2384
+Tue Dec 22 12:04:28 2026 formal-3-2 periodic-D ready 3 True notices 2354 segments 2699
+Tue Dec 22 12:04:37 2026 formal-3-2 periodic-A ready 0 True notices 2354 segments 3708
+Tue Dec 22 12:04:47 2026 formal-3-2 periodic-B ready 3 True notices 2354 segments 2724
+Tue Dec 22 12:04:57 2026 formal-3-2 periodic-C ready 0 True notices 2354 segments 3756
+Tue Dec 22 12:05:35 2026 formal-3-2 edge-A ready 0 True notices 4896 segments 7628
+Tue Dec 22 12:06:13 2026 formal-3-2 edge-B ready 3 True notices 4896 segments 6970
+Tue Dec 22 12:06:51 2026 formal-3-2 edge-C ready 0 True notices 4896 segments 5484
+Tue Dec 22 12:07:29 2026 formal-3-2 edge-D ready 3 True notices 4896 segments 5863
+PASS formal-3-2 12 windows 117791 grants, 25 unmatched
+Tue Dec 22 12:08:34 2026 formal-5-2 rr-C ready 0 True notices 2325 segments 3717
+Tue Dec 22 12:09:00 2026 formal-5-2 rr-D ready 5 True notices 2325 segments 2386
+Tue Dec 22 12:09:26 2026 formal-5-2 rr-A ready 0 True notices 2325 segments 3954
+Tue Dec 22 12:09:52 2026 formal-5-2 rr-B ready 5 True notices 2325 segments 2346
+Tue Dec 22 12:09:59 2026 formal-5-2 periodic-D ready 5 True notices 2554 segments 2838
+Tue Dec 22 12:10:06 2026 formal-5-2 periodic-A ready 0 True notices 2554 segments 3962
+Tue Dec 22 12:10:13 2026 formal-5-2 periodic-B ready 5 True notices 2554 segments 2927
+Tue Dec 22 12:10:20 2026 formal-5-2 periodic-C ready 0 True notices 2554 segments 3890
+Tue Dec 22 12:10:47 2026 formal-5-2 edge-A ready 0 True notices 5610 segments 8625
+Tue Dec 22 12:11:13 2026 formal-5-2 edge-B ready 5 True notices 5610 segments 7869
+Tue Dec 22 12:11:40 2026 formal-5-2 edge-C ready 0 True notices 5610 segments 6309
+Tue Dec 22 12:12:06 2026 formal-5-2 edge-D ready 5 True notices 5610 segments 6797
+PASS formal-5-2 12 windows 121482 grants, 30 unmatched
+Tue Dec 22 12:13:05 2026 formal-7-2 rr-C ready 0 True notices 2436 segments 3874
+Tue Dec 22 12:13:25 2026 formal-7-2 rr-D ready 7 True notices 2436 segments 2530
+Tue Dec 22 12:13:45 2026 formal-7-2 rr-A ready 0 True notices 2436 segments 4073
+Tue Dec 22 12:14:04 2026 formal-7-2 rr-B ready 7 True notices 2436 segments 2454
+Tue Dec 22 12:14:10 2026 formal-7-2 periodic-D ready 7 True notices 2756 segments 3041
+Tue Dec 22 12:14:16 2026 formal-7-2 periodic-A ready 0 True notices 2756 segments 4242
+Tue Dec 22 12:14:21 2026 formal-7-2 periodic-B ready 7 True notices 2756 segments 3199
+Tue Dec 22 12:14:27 2026 formal-7-2 periodic-C ready 0 True notices 2755 segments 4104
+Tue Dec 22 12:14:47 2026 formal-7-2 edge-A ready 0 True notices 5712 segments 9007
+Tue Dec 22 12:15:07 2026 formal-7-2 edge-B ready 7 True notices 5712 segments 7820
+Tue Dec 22 12:15:27 2026 formal-7-2 edge-C ready 0 True notices 5712 segments 6542
+Tue Dec 22 12:15:46 2026 formal-7-2 edge-D ready 7 True notices 5712 segments 7032
+PASS formal-7-2 12 windows 120321 grants, 31 unmatched
+Tue Dec 22 12:16:40 2026 formal-9-2 rr-C ready 0 True notices 2547 segments 3887
+Tue Dec 22 12:16:56 2026 formal-9-2 rr-D ready 9 True notices 2547 segments 2669
+Tue Dec 22 12:17:13 2026 formal-9-2 rr-A ready 0 True notices 2547 segments 4506
+Tue Dec 22 12:17:29 2026 formal-9-2 rr-B ready 9 True notices 2547 segments 2636
+Tue Dec 22 12:17:34 2026 formal-9-2 periodic-D ready 9 True notices 2959 segments 3390
+Tue Dec 22 12:17:39 2026 formal-9-2 periodic-A ready 0 True notices 2958 segments 4517
+Tue Dec 22 12:17:44 2026 formal-9-2 periodic-B ready 9 True notices 2958 segments 3571
+Tue Dec 22 12:17:49 2026 formal-9-2 periodic-C ready 0 True notices 2959 segments 4250
+Tue Dec 22 12:18:07 2026 formal-9-2 edge-A ready 0 True notices 6426 segments 10266
+Tue Dec 22 12:18:24 2026 formal-9-2 edge-B ready 9 True notices 6426 segments 8969
+Tue Dec 22 12:18:42 2026 formal-9-2 edge-C ready 0 True notices 6426 segments 7620
+Tue Dec 22 12:18:59 2026 formal-9-2 edge-D ready 9 True notices 6426 segments 8016
+PASS formal-9-2 12 windows 133983 grants, 52 unmatched
+Tue Dec 22 12:19:53 2026 formal-10-2 rr-C ready 0 True notices 2600 segments 4022
+Tue Dec 22 12:20:08 2026 formal-10-2 rr-D ready 10 True notices 2600 segments 2688
+Tue Dec 22 12:20:23 2026 formal-10-2 rr-A ready 0 True notices 2600 segments 4632
+Tue Dec 22 12:20:38 2026 formal-10-2 rr-B ready 10 True notices 2600 segments 2663
+Tue Dec 22 12:20:43 2026 formal-10-2 periodic-D ready 10 True notices 3057 segments 3521
+Tue Dec 22 12:20:48 2026 formal-10-2 periodic-A ready 0 True notices 3057 segments 4818
+Tue Dec 22 12:20:53 2026 formal-10-2 periodic-B ready 10 True notices 3057 segments 3808
+Tue Dec 22 12:20:58 2026 formal-10-2 periodic-C ready 0 True notices 3057 segments 4309
+Tue Dec 22 12:21:15 2026 formal-10-2 edge-A ready 0 True notices 7140 segments 11318
+Tue Dec 22 12:21:33 2026 formal-10-2 edge-B ready 10 True notices 7140 segments 10165
+Tue Dec 22 12:21:50 2026 formal-10-2 edge-C ready 0 True notices 7140 segments 8215
+Tue Dec 22 12:22:07 2026 formal-10-2 edge-D ready 10 True notices 7140 segments 8321
+PASS formal-10-2 12 windows 138711 grants, 47 unmatched
+Tue Dec 22 12:24:27 2026 formal-1-3 rr-D ready 1 False notices 2105 segments 2191
+Tue Dec 22 12:26:22 2026 formal-1-3 rr-A ready 0 True notices 2105 segments 4210
+Tue Dec 22 12:28:16 2026 formal-1-3 rr-B ready 1 False notices 2105 segments 2246
+Tue Dec 22 12:30:10 2026 formal-1-3 rr-C ready 0 True notices 2105 segments 3200
+Tue Dec 22 12:30:34 2026 formal-1-3 periodic-A ready 0 True notices 2151 segments 3588
+Tue Dec 22 12:30:58 2026 formal-1-3 periodic-B ready 1 True notices 2151 segments 2580
+Tue Dec 22 12:31:22 2026 formal-1-3 periodic-C ready 0 True notices 2151 segments 3805
+Tue Dec 22 12:31:45 2026 formal-1-3 periodic-D ready 1 True notices 2151 segments 2657
+Tue Dec 22 12:33:26 2026 formal-1-3 edge-B ready 1 True notices 4386 segments 7032
+Tue Dec 22 12:35:06 2026 formal-1-3 edge-C ready 0 True notices 4386 segments 4796
+Tue Dec 22 12:36:46 2026 formal-1-3 edge-D ready 1 True notices 4386 segments 6714
+Tue Dec 22 12:38:25 2026 formal-1-3 edge-A ready 0 True notices 4386 segments 6603
+PASS formal-1-3 12 windows 100841 grants, 7 unmatched
+Tue Dec 22 12:39:36 2026 formal-3-3 rr-D ready 3 False notices 2217 segments 2345
+Tue Dec 22 12:40:17 2026 formal-3-3 rr-A ready 0 True notices 2217 segments 4072
+Tue Dec 22 12:40:58 2026 formal-3-3 rr-B ready 3 False notices 2217 segments 2326
+Tue Dec 22 12:41:39 2026 formal-3-3 rr-C ready 0 True notices 2217 segments 3517
+Tue Dec 22 12:41:48 2026 formal-3-3 periodic-A ready 0 True notices 2354 segments 3828
+Tue Dec 22 12:41:58 2026 formal-3-3 periodic-B ready 3 True notices 2354 segments 2629
+Tue Dec 22 12:42:08 2026 formal-3-3 periodic-C ready 0 True notices 2355 segments 3800
+Tue Dec 22 12:42:17 2026 formal-3-3 periodic-D ready 3 True notices 2355 segments 2662
+Tue Dec 22 12:42:56 2026 formal-3-3 edge-B ready 3 True notices 4896 segments 6743
+Tue Dec 22 12:43:34 2026 formal-3-3 edge-C ready 0 True notices 4896 segments 5553
+Tue Dec 22 12:44:12 2026 formal-3-3 edge-D ready 3 True notices 4896 segments 6223
+Tue Dec 22 12:44:50 2026 formal-3-3 edge-A ready 0 True notices 4896 segments 7521
+PASS formal-3-3 12 windows 119728 grants, 19 unmatched
+Tue Dec 22 12:45:51 2026 formal-5-3 rr-D ready 5 True notices 2325 segments 2407
+Tue Dec 22 12:46:17 2026 formal-5-3 rr-A ready 0 True notices 2325 segments 4048
+Tue Dec 22 12:46:43 2026 formal-5-3 rr-B ready 5 True notices 2325 segments 2391
+Tue Dec 22 12:47:10 2026 formal-5-3 rr-C ready 0 True notices 2325 segments 3712
+Tue Dec 22 12:47:16 2026 formal-5-3 periodic-A ready 0 True notices 2553 segments 4182
+Tue Dec 22 12:47:23 2026 formal-5-3 periodic-B ready 5 True notices 2554 segments 2923
+Tue Dec 22 12:47:30 2026 formal-5-3 periodic-C ready 0 True notices 2554 segments 4034
+Tue Dec 22 12:47:37 2026 formal-5-3 periodic-D ready 5 True notices 2554 segments 2854
+Tue Dec 22 12:48:04 2026 formal-5-3 edge-B ready 5 True notices 5610 segments 8069
+Tue Dec 22 12:48:31 2026 formal-5-3 edge-C ready 0 True notices 5610 segments 6308
+Tue Dec 22 12:48:57 2026 formal-5-3 edge-D ready 5 True notices 5610 segments 7172
+Tue Dec 22 12:49:24 2026 formal-5-3 edge-A ready 0 True notices 5610 segments 8678
+PASS formal-5-3 12 windows 122422 grants, 24 unmatched
+Tue Dec 22 12:50:22 2026 formal-7-3 rr-D ready 7 True notices 2436 segments 2549
+Tue Dec 22 12:50:42 2026 formal-7-3 rr-A ready 0 True notices 2436 segments 4204
+Tue Dec 22 12:51:02 2026 formal-7-3 rr-B ready 7 True notices 2436 segments 2495
+Tue Dec 22 12:51:22 2026 formal-7-3 rr-C ready 0 True notices 2436 segments 3787
+Tue Dec 22 12:51:28 2026 formal-7-3 periodic-A ready 0 True notices 2756 segments 4544
+Tue Dec 22 12:51:33 2026 formal-7-3 periodic-B ready 7 True notices 2756 segments 3146
+Tue Dec 22 12:51:39 2026 formal-7-3 periodic-C ready 0 True notices 2756 segments 3962
+Tue Dec 22 12:51:45 2026 formal-7-3 periodic-D ready 7 True notices 2756 segments 3055
+Tue Dec 22 12:52:05 2026 formal-7-3 edge-B ready 7 True notices 5712 segments 7669
+Tue Dec 22 12:52:25 2026 formal-7-3 edge-C ready 0 True notices 5712 segments 6524
+Tue Dec 22 12:52:44 2026 formal-7-3 edge-D ready 7 True notices 5712 segments 6675
+Tue Dec 22 12:53:04 2026 formal-7-3 edge-A ready 0 True notices 5712 segments 8861
+PASS formal-7-3 12 windows 121955 grants, 27 unmatched
+Tue Dec 22 12:54:02 2026 formal-9-3 rr-D ready 9 True notices 2547 segments 2673
+Tue Dec 22 12:54:18 2026 formal-9-3 rr-A ready 0 True notices 2547 segments 4297
+Tue Dec 22 12:54:34 2026 formal-9-3 rr-B ready 9 True notices 2547 segments 2592
+Tue Dec 22 12:54:51 2026 formal-9-3 rr-C ready 0 True notices 2547 segments 3843
+Tue Dec 22 12:54:56 2026 formal-9-3 periodic-A ready 0 True notices 2958 segments 4952
+Tue Dec 22 12:55:01 2026 formal-9-3 periodic-B ready 9 True notices 2958 segments 3452
+Tue Dec 22 12:55:06 2026 formal-9-3 periodic-C ready 0 True notices 2959 segments 4205
+Tue Dec 22 12:55:11 2026 formal-9-3 periodic-D ready 9 True notices 2958 segments 3258
+Tue Dec 22 12:55:29 2026 formal-9-3 edge-B ready 9 True notices 6426 segments 8603
+Tue Dec 22 12:55:46 2026 formal-9-3 edge-C ready 0 True notices 6426 segments 7121
+Tue Dec 22 12:56:03 2026 formal-9-3 edge-D ready 9 False notices 6426 segments 7470
+Tue Dec 22 12:56:21 2026 formal-9-3 edge-A ready 0 True notices 6426 segments 10148
+PASS formal-9-3 12 windows 132908 grants, 42 unmatched
+Tue Dec 22 12:57:19 2026 formal-10-3 rr-D ready 10 True notices 2600 segments 2692
+Tue Dec 22 12:57:34 2026 formal-10-3 rr-A ready 0 True notices 2600 segments 4369
+Tue Dec 22 12:57:49 2026 formal-10-3 rr-B ready 10 True notices 2600 segments 2641
+Tue Dec 22 12:58:04 2026 formal-10-3 rr-C ready 0 True notices 2600 segments 3871
+Tue Dec 22 12:58:09 2026 formal-10-3 periodic-A ready 0 True notices 3057 segments 5073
+Tue Dec 22 12:58:14 2026 formal-10-3 periodic-B ready 10 True notices 3057 segments 3645
+Tue Dec 22 12:58:19 2026 formal-10-3 periodic-C ready 0 True notices 3057 segments 4286
+Tue Dec 22 12:58:23 2026 formal-10-3 periodic-D ready 10 True notices 3057 segments 3416
+Tue Dec 22 12:58:41 2026 formal-10-3 edge-B ready 10 True notices 7140 segments 9361
+Tue Dec 22 12:58:59 2026 formal-10-3 edge-C ready 0 True notices 7140 segments 8331
+Tue Dec 22 12:59:16 2026 formal-10-3 edge-D ready 10 True notices 7140 segments 8322
+Tue Dec 22 12:59:33 2026 formal-10-3 edge-A ready 0 True notices 7140 segments 11031
+PASS formal-10-3 12 windows 137768 grants, 44 unmatched
+Tue Dec 22 13:01:53 2026 formal-1-4 rr-A ready 0 True notices 2105 segments 3186
+Tue Dec 22 13:03:47 2026 formal-1-4 rr-B ready 1 True notices 2105 segments 2105
+Tue Dec 22 13:05:42 2026 formal-1-4 rr-C ready 0 True notices 2105 segments 3170
+Tue Dec 22 13:07:36 2026 formal-1-4 rr-D ready 1 True notices 2105 segments 2133
+Tue Dec 22 13:08:00 2026 formal-1-4 periodic-B ready 1 True notices 2151 segments 2181
+Tue Dec 22 13:08:23 2026 formal-1-4 periodic-C ready 0 True notices 2151 segments 2981
+Tue Dec 22 13:08:47 2026 formal-1-4 periodic-D ready 1 True notices 2151 segments 2174
+Tue Dec 22 13:09:11 2026 formal-1-4 periodic-A ready 0 True notices 2151 segments 3148
+Tue Dec 22 13:10:51 2026 formal-1-4 edge-C ready 0 True notices 4386 segments 4917
+Tue Dec 22 13:12:31 2026 formal-1-4 edge-D ready 1 True notices 4386 segments 4914
+Tue Dec 22 13:14:11 2026 formal-1-4 edge-A ready 0 True notices 4386 segments 6579
+Tue Dec 22 13:15:51 2026 formal-1-4 edge-B ready 1 True notices 4386 segments 5211
+PASS formal-1-4 12 windows 92172 grants, 8 unmatched
+Tue Dec 22 13:17:03 2026 formal-3-4 rr-A ready 0 True notices 2217 segments 3697
+Tue Dec 22 13:17:44 2026 formal-3-4 rr-B ready 3 True notices 2217 segments 2219
+Tue Dec 22 13:18:25 2026 formal-3-4 rr-C ready 0 True notices 2217 segments 3520
+Tue Dec 22 13:19:06 2026 formal-3-4 rr-D ready 3 True notices 2217 segments 2301
+Tue Dec 22 13:19:16 2026 formal-3-4 periodic-B ready 3 True notices 2354 segments 2539
+Tue Dec 22 13:19:25 2026 formal-3-4 periodic-C ready 0 True notices 2354 segments 3471
+Tue Dec 22 13:19:35 2026 formal-3-4 periodic-D ready 3 True notices 2354 segments 2542
+Tue Dec 22 13:19:45 2026 formal-3-4 periodic-A ready 0 True notices 2354 segments 3643
+Tue Dec 22 13:20:23 2026 formal-3-4 edge-C ready 0 True notices 4896 segments 5391
+Tue Dec 22 13:21:01 2026 formal-3-4 edge-D ready 3 True notices 4896 segments 5371
+Tue Dec 22 13:21:39 2026 formal-3-4 edge-A ready 0 True notices 4896 segments 7435
+Tue Dec 22 13:22:17 2026 formal-3-4 edge-B ready 3 True notices 4896 segments 5723
+PASS formal-3-4 12 windows 118668 grants, 19 unmatched
+Tue Dec 22 13:23:18 2026 formal-5-4 rr-A ready 0 True notices 2325 segments 3982
+Tue Dec 22 13:23:45 2026 formal-5-4 rr-B ready 5 True notices 2325 segments 2364
+Tue Dec 22 13:24:11 2026 formal-5-4 rr-C ready 0 True notices 2325 segments 3717
+Tue Dec 22 13:24:37 2026 formal-5-4 rr-D ready 5 True notices 2325 segments 2380
+Tue Dec 22 13:24:44 2026 formal-5-4 periodic-B ready 5 True notices 2554 segments 2795
+Tue Dec 22 13:24:51 2026 formal-5-4 periodic-C ready 0 True notices 2554 segments 3839
+Tue Dec 22 13:24:58 2026 formal-5-4 periodic-D ready 5 True notices 2554 segments 2745
+Tue Dec 22 13:25:04 2026 formal-5-4 periodic-A ready 0 True notices 2554 segments 3879
+Tue Dec 22 13:25:32 2026 formal-5-4 edge-C ready 0 True notices 5610 segments 6318
+Tue Dec 22 13:25:58 2026 formal-5-4 edge-D ready 5 True notices 5610 segments 6632
+Tue Dec 22 13:26:25 2026 formal-5-4 edge-A ready 0 True notices 5610 segments 8544
+Tue Dec 22 13:26:51 2026 formal-5-4 edge-B ready 5 True notices 5610 segments 7320
+PASS formal-5-4 12 windows 122292 grants, 26 unmatched
+Tue Dec 22 13:27:50 2026 formal-7-4 rr-A ready 0 True notices 2436 segments 4132
+Tue Dec 22 13:28:10 2026 formal-7-4 rr-B ready 7 True notices 2436 segments 2451
+Tue Dec 22 13:28:29 2026 formal-7-4 rr-C ready 0 True notices 2436 segments 3776
+Tue Dec 22 13:28:49 2026 formal-7-4 rr-D ready 7 True notices 2436 segments 2531
+Tue Dec 22 13:28:55 2026 formal-7-4 periodic-B ready 7 True notices 2756 segments 3149
+Tue Dec 22 13:29:01 2026 formal-7-4 periodic-C ready 0 True notices 2756 segments 3971
+Tue Dec 22 13:29:06 2026 formal-7-4 periodic-D ready 7 True notices 2756 segments 3028
+Tue Dec 22 13:29:12 2026 formal-7-4 periodic-A ready 0 True notices 2756 segments 4225
+Tue Dec 22 13:29:32 2026 formal-7-4 edge-C ready 0 True notices 5712 segments 6660
+Tue Dec 22 13:29:52 2026 formal-7-4 edge-D ready 7 True notices 5712 segments 6523
+Tue Dec 22 13:30:11 2026 formal-7-4 edge-A ready 0 True notices 5712 segments 8902
+Tue Dec 22 13:30:31 2026 formal-7-4 edge-B ready 7 True notices 5712 segments 7144
+PASS formal-7-4 12 windows 118669 grants, 33 unmatched
+Tue Dec 22 13:31:25 2026 formal-9-4 rr-A ready 0 True notices 2547 segments 4399
+Tue Dec 22 13:31:41 2026 formal-9-4 rr-B ready 9 True notices 2547 segments 2573
+Tue Dec 22 13:31:58 2026 formal-9-4 rr-C ready 0 True notices 2547 segments 3882
+Tue Dec 22 13:32:14 2026 formal-9-4 rr-D ready 9 True notices 2547 segments 2652
+Tue Dec 22 13:32:19 2026 formal-9-4 periodic-B ready 9 True notices 2958 segments 3447
+Tue Dec 22 13:32:24 2026 formal-9-4 periodic-C ready 0 True notices 2959 segments 4102
+Tue Dec 22 13:32:29 2026 formal-9-4 periodic-D ready 9 True notices 2959 segments 3263
+Tue Dec 22 13:32:34 2026 formal-9-4 periodic-A ready 0 True notices 2958 segments 4429
+Tue Dec 22 13:32:52 2026 formal-9-4 edge-C ready 0 True notices 6426 segments 7809
+Tue Dec 22 13:33:09 2026 formal-9-4 edge-D ready 9 True notices 6426 segments 7798
+Tue Dec 22 13:33:26 2026 formal-9-4 edge-A ready 0 True notices 6426 segments 10008
+Tue Dec 22 13:33:44 2026 formal-9-4 edge-B ready 9 True notices 6426 segments 8033
+PASS formal-9-4 12 windows 131546 grants, 44 unmatched
+Tue Dec 22 13:34:38 2026 formal-10-4 rr-A ready 0 True notices 2600 segments 4480
+Tue Dec 22 13:34:53 2026 formal-10-4 rr-B ready 10 True notices 2600 segments 2651
+Tue Dec 22 13:35:08 2026 formal-10-4 rr-C ready 0 True notices 2600 segments 3848
+Tue Dec 22 13:35:23 2026 formal-10-4 rr-D ready 10 True notices 2600 segments 2693
+Tue Dec 22 13:35:28 2026 formal-10-4 periodic-B ready 10 True notices 3057 segments 3612
+Tue Dec 22 13:35:33 2026 formal-10-4 periodic-C ready 0 True notices 3057 segments 4241
+Tue Dec 22 13:35:37 2026 formal-10-4 periodic-D ready 10 True notices 3057 segments 3372
+Tue Dec 22 13:35:42 2026 formal-10-4 periodic-A ready 0 True notices 3057 segments 4439
+Tue Dec 22 13:36:00 2026 formal-10-4 edge-C ready 0 True notices 7140 segments 8458
+Tue Dec 22 13:36:17 2026 formal-10-4 edge-D ready 10 True notices 7140 segments 8053
+Tue Dec 22 13:36:35 2026 formal-10-4 edge-A ready 0 True notices 7140 segments 11043
+Tue Dec 22 13:36:52 2026 formal-10-4 edge-B ready 10 True notices 7140 segments 8817
+PASS formal-10-4 12 windows 138350 grants, 54 unmatched
+formal-1-3
+formal-1-4
+formal-10-3
+formal-10-4
+formal-3-3
+formal-3-4
+formal-5-3
+formal-5-4
+formal-7-3
+formal-7-4
+formal-9-3
+formal-9-4
+matrix 360 groups 72 minN 10077
+findfont: Failed to find font weight semibold for DejaVu Sans, now using 700.
+rr
+edge
+periodic
+audited 360
